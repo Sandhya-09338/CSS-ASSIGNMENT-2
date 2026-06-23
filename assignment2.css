@@ -1,0 +1,136 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("background image.jpg");
+    background-size: cover;
+}
+.header{
+    align-items: center;
+    margin: 20px;
+    justify-content: space-between;
+    display: flex;
+}
+
+
+.container{
+    border: 10px solid lime;
+    margin: 10px;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+.box{
+    color: white;
+    border: 5px solid red;
+    border-radius: 20px;
+    background-color: black;
+    padding: 10px;
+    font-style: italic;
+    /* height: 100px; */
+    width: 350px;
+
+}
+.menu{
+    color: white;
+    border: 5px solid red;
+    border-radius: 20px;
+    background-color: black;
+    padding: 10px;
+    /* height: 100px; */
+    width: 450px;
+}
+.offer{
+    border-radius: 50%;
+    background-color: rgb(26, 126, 126);
+    width: 450px;
+    height: 450px;
+    justify-content: space-around;
+    margin:20px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    border: 4px solid grey;
+    overflow: hidden;
+}
+.middle{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.form{
+    box-sizing: border-box;
+    border: 6px dashed red;
+    width: 500px;
+    text-align: center;
+    padding:5px;
+    color: red;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+}
+.head{
+    color: white;
+    border: 5px solid red;
+    border-radius: 30px;
+    background-color: black;
+    padding-left: 20px;
+    width: 500px;
+    text-align: center;
+    margin: 20px auto;
+    font-style: italic;
+}
+.list{
+    align-items: center;
+    margin-top: 20px;
+    grid-template-columns: repeat(3,1fr);
+    /* justify-content: space-between; */
+    display: grid;
+    gap: 40px;
+    padding-left: 20px;
+    text-align: center;
+    
+}
+.starter{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 3px solid green;
+    border-radius: 20px;
+
+}
+.southindian{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 3px solid green;
+    border-radius: 20px;
+}
+.indiankitchen{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 3px solid green;
+    border-radius: 20px;
+}
+.ricesalad{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 3px solid green;
+    border-radius: 20px;
+}
+.tandooribread{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 3px solid green;
+    border-radius: 20px;
+}
+.other{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 3px solid green;
+    border-radius: 20px;
+    
+}
